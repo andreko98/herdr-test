@@ -1,0 +1,6 @@
+@HerdrTest.Api_HostAddress = http://localhost:5053
+
+GET {{HerdrTest.Api_HostAddress}}/api/rooms
+Accept: application/json
+
+###
